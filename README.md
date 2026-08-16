@@ -1,1 +1,1 @@
-# calculator-with-python
+# mini-project-with-python
